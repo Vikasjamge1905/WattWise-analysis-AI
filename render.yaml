@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: wattwise-ai-project
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: npm install --include=dev --legacy-peer-deps && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: APP_ENV
+        value: production
+      - key: DEMO_MODE
+        value: "true"
+      - key: DATABASE_PATH
+        value: ./storage/wattwise.db
+      - key: LOCAL_STORAGE_PATH
+        value: ./storage
+      - key: VITE_API_BASE_URL
+        value: /api/v1
+      - key: GEMINI_API_KEY
+        sync: false

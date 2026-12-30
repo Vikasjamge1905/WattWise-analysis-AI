@@ -1,0 +1,6 @@
+{
+  "name": "WattWise AI",
+  "description": "Intelligent Electricity Bill Processing, Energy Forecasting and Budget Management Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
